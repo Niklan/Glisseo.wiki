@@ -1,1 +1,1 @@
-[ ]- remove $unpublished variable from node.tpl.php
+- [ ] remove $unpublished variable from node.tpl.php
