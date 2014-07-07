@@ -1,0 +1,1 @@
+[ ] - remove $unpublished variable from node.tpl.php
