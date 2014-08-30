@@ -1,10 +1,17 @@
 Buttons examples.
 
+## Normal buttons
+
 ```html
-<!-- Normal buttons -->
 <input type="button" value="Button">
 <button>Button 2</button>
 <a href="#" class="button-normal">Button 3</a>
 ```
 
 ![Normal buttons](http://i.imgur.com/kiz0MsS.png)
+
+```html
+<input type="button" value="Focused" class="focus">
+<input type="button" value="Active" class="active">
+<input type="button" value="Disabled" class="disabled">
+```
