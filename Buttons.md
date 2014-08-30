@@ -33,3 +33,20 @@ Buttons examples.
 ```
 
 ![Submit buttons states](http://i.imgur.com/0T9S0Ez.png)
+
+## Preview buttons
+
+#edit-privew - Drupal specific id for form submit button.
+
+```html
+<input type="submit" value="Preview button" id="edit-preview">
+<a href="#" class="button-preview">Preview button link</a>
+```
+![Preview button](http://i.imgur.com/abY9Ka1.png)
+
+```html
+<input type="submit" value="Focused" id="edit-preview" class="focus">
+<input type="submit" value="Active" id="edit-preview" class="active">
+<input type="submit" value="Dsabled" id="edit-preview" class="disabled">
+```
+![Preview button states](http://i.imgur.com/iNMxpqF.png)
