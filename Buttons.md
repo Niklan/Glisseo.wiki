@@ -50,3 +50,18 @@ Buttons examples.
 <input type="submit" value="Dsabled" id="edit-preview" class="disabled">
 ```
 ![Preview button states](http://i.imgur.com/iNMxpqF.png)
+
+# Delete button
+
+```html
+<input type="submit" value="Delete button" id="edit-delete">
+<a href="#" class="button-delete">Delete button link</a>
+```
+![Delete button](http://i.imgur.com/GGXPPXt.png)
+
+```html
+<input type="submit" value="Focused" id="edit-delete" class="focus">
+<input type="submit" value="Active" id="edit-delete" class="active">
+<input type="submit" value="Disabled" id="edit-delete" class="disabled">
+```
+![Delete button states](http://i.imgur.com/8P57lBz.png)
