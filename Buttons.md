@@ -16,3 +16,12 @@ Buttons examples.
 <input type="button" value="Disabled" class="disabled">
 ```
 ![Normal buttons states](http://i.imgur.com/B4z8Hag.png)
+
+## Submit buttons
+
+```html
+<input type="submit" value="Submit button">
+<a href="#" class="button-submit">Submit button link</a>
+```
+
+![Submit buttons](http://i.imgur.com/lKZKmgK.png)
