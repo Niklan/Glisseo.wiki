@@ -36,7 +36,7 @@ Buttons examples.
 
 ## Preview buttons
 
-#edit-privew - Drupal specific id for form submit button.
+`#edit-privew` - Drupal specific id for form submit button.
 
 ```html
 <input type="submit" value="Preview button" id="edit-preview">
