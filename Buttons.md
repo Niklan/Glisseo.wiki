@@ -25,3 +25,11 @@ Buttons examples.
 ```
 
 ![Submit buttons](http://i.imgur.com/lKZKmgK.png)
+
+```html
+<input type="submit" value="Focused" class="focus">
+<input type="submit" value="Active" class="active">
+<input type="submit" value="Dsabled" class="disabled">
+```
+
+![Submit buttons states](http://i.imgur.com/0T9S0Ez.png)
