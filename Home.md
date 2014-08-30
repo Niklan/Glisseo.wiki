@@ -1,6 +1,6 @@
 Glisseo is Drupal base theme.
 
-## Documentations
+### Documentations
 * [Buttons](https://github.com/Niklan/Glisseo/wiki/Buttons)
   * [Normal buttons](https://github.com/Niklan/Glisseo/wiki/Buttons#normal-buttons)
   * [Submit buttons](https://github.com/Niklan/Glisseo/wiki/Buttons#submit-buttons)
