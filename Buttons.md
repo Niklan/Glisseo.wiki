@@ -15,3 +15,4 @@ Buttons examples.
 <input type="button" value="Active" class="active">
 <input type="button" value="Disabled" class="disabled">
 ```
+![Normal buttons states](http://i.imgur.com/B4z8Hag.png)
