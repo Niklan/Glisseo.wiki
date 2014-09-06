@@ -3,19 +3,16 @@ Buttons examples.
 ## Normal buttons
 
 ```html
-<input type="button" value="Button">
-<button>Button 2</button>
-<a href="#" class="button-normal">Button 3</a>
-```
-
-![Normal buttons](http://i.imgur.com/kiz0MsS.png)
-
-```html
+<input type="button" value="Normal button">
 <input type="button" value="Focused" class="focus">
 <input type="button" value="Active" class="active">
 <input type="button" value="Disabled" class="disabled">
+
+.button {}
+.button-normal {}
 ```
-![Normal buttons states](http://i.imgur.com/B4z8Hag.png)
+
+![Normal buttons](http://i.imgur.com/rmADckQ.png)
 
 ## Submit buttons
 
