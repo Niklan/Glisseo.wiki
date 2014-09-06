@@ -30,32 +30,26 @@ Buttons examples.
 
 ## Preview buttons
 
-`#edit-privew` - Drupal specific id for form submit button.
-
 ```html
-<input type="submit" value="Preview button" id="edit-preview">
-<a href="#" class="button-preview">Preview button link</a>
-```
-![Preview button](http://i.imgur.com/abY9Ka1.png)
+<input type="submit" value="Preview button" class="button-preview">
+<input type="submit" value="Focused" class="button-preview focus">
+<input type="submit" value="Active" class="button-preview active">
+<input type="submit" value="Disabled" class="button-preview disabled">
 
-```html
-<input type="submit" value="Focused" id="edit-preview" class="focus">
-<input type="submit" value="Active" id="edit-preview" class="active">
-<input type="submit" value="Dsabled" id="edit-preview" class="disabled">
+#edit-preview {}
+.button-preview {}
 ```
-![Preview button states](http://i.imgur.com/iNMxpqF.png)
+![Preview button](http://i.imgur.com/Bd4fFyS.png)
 
 # Delete button
 
 ```html
-<input type="submit" value="Delete button" id="edit-delete">
-<a href="#" class="button-delete">Delete button link</a>
-```
-![Delete button](http://i.imgur.com/GGXPPXt.png)
+<input type="submit" value="Delete button" class="button-delete">
+<input type="submit" value="Focused" class="button-delete focus">
+<input type="submit" value="Active" class="button-delete active">
+<input type="submit" value="Disabled" class="button-delete disabled">
 
-```html
-<input type="submit" value="Focused" id="edit-delete" class="focus">
-<input type="submit" value="Active" id="edit-delete" class="active">
-<input type="submit" value="Disabled" id="edit-delete" class="disabled">
+#edit-delete {}
+.button-delete
 ```
-![Delete button states](http://i.imgur.com/8P57lBz.png)
+![Delete button](http://i.imgur.com/JsExTpt.png)
